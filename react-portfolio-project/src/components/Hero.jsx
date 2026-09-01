@@ -45,9 +45,9 @@ export default function Hero() {
         <div className="hero__copy">
           <span className="eyebrow">Welcome All In My Portfolio</span>
           <h1>
-            Hi! I'm Islam<br />
-            Mohamed<br />
-            Abdelaziz, <span className="typed-text">{role}</span><span className="cursor">|</span>
+            Hi! I'm Zeinab<br />
+            Hasan<br />
+            Srour, <span className="typed-text">{role}</span><span className="cursor">|</span>
           </h1>
           <p>Hello Everyone , I have 8 years of Experience in Web Development</p>
           <a className="hero__cta" href="#connect">Let's Connect <span>→</span></a>
